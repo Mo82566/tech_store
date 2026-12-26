@@ -19,6 +19,7 @@ class Account extends StatefulWidget {
 class _AccountState extends State<Account> {
   @override
   Widget build(BuildContext context) {
+    String? name = FirebaseAuth.instance.currentUser?.displayName;
     var theme = context.watch<Themeapp>().theme.name;
     return Scaffold(
       appBar: AppBar(title: Text("Profile"), centerTitle: true),
@@ -43,13 +44,11 @@ class _AccountState extends State<Account> {
                           .scaffoldBackgroundColor,
                       radius: 45,
                       child: Text(
-                        FirebaseAuth.instance.currentUser!.displayName == null
+                        name == null
                             ? "User"
-                            : FirebaseAuth.instance.currentUser!.displayName ==
-                                  ""
+                            : name == ""
                             ? "User"
-                            : FirebaseAuth.instance.currentUser!.displayName![0]
-                                  .toUpperCase(),
+                            : name[0].toUpperCase(),
                         style: TextStyle(
                           fontSize: 20,
                           fontWeight: FontWeight.bold,
