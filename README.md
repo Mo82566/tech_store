@@ -1,17 +1,31 @@
-# tech_store
+# Tech Store
 
-A new Flutter project.
+A Flutter e-commerce app for browsing and ordering tech products.
 
-## Getting Started
+## Features
+- Email and Google sign-in, with password reset
+- Categories and product search
+- Cart and favorites saved per user
+- Checkout and order history
+- Editable profile
+- Light and dark mode
 
-This project is a starting point for a Flutter application.
+## Built With
+Flutter, Dart, Provider, Firebase Authentication, Cloud Firestore, shared_preferences
 
-A few resources to get you started if this is your first Flutter project:
+## Screenshots
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### Login and Sign Up
+<img src="photos/Screenshot_1798327938.png" width="200"> <img src="photos/Screenshot_1798327883.png" width="200">
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Home (Light and Dark)
+<img src="photos/Screenshot_1798327502.png" width="200"> <img src="photos/Screenshot_1798327366.png" width="200">
+
+### Product Details
+<img src="photos/Screenshot_1798327566.png" width="200"> <img src="photos/Screenshot_1798327544.png" width="200">
+
+### Cart and Checkout
+<img src="photos/Screenshot_1798327401.png" width="200"> <img src="photos/Screenshot_1798327425.png" width="200">
+
+### My Orders and Account
+<img src="photos/Screenshot_1798327455.png" width="200"> <img src="photos/Screenshot_1798327473.png" width="200">
