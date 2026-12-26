@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "503840611224",
+    "project_id": "tech-store-efbd4",
+    "storage_bucket": "tech-store-efbd4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:503840611224:android:ae750e6956df4b5e42e9ed",
+        "android_client_info": {
+          "package_name": "com.example.tech_store"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "503840611224-5063hmhjfbddnjj4urcebq249qqvgiaj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.tech_store",
+            "certificate_hash": "b24c83477d741eef5b776c86f66db7bdde7774ba"
+          }
+        },
+        {
+          "client_id": "503840611224-95gso1dgf22esop2qr5pv5ipg4rrq1ef.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCr4rC4G9YMjuvWEXmRsFB6Agzp27NehbY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "503840611224-95gso1dgf22esop2qr5pv5ipg4rrq1ef.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
